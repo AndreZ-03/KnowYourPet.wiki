@@ -1,9 +1,9 @@
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Deseo que en la aplicación, permite al usuario seleccionar el país al que quiere viajar, donde posee 192 opciones para elegir. No obstante, como un plan de viajes tiene una fecha de inicio y fin de viaje, deben definirse las fechas para su validación (La duración del viaje puede establecerlo a partir de días, semanas, meses o años).                   | Cesar | Vinni |
+| RQ01 | Deseo una interfaz en la que todos los médicos puedan tener un registro según su trabajo, a la que pueden acceder por medio de un usuario y contraseña que en un primer instante puede ser creado por el mismo usuario y así permitir un acceso privado a la información y posible investigación de cada medico vinculado                   | Cristian Escobar | Andres Herreño |
 
-
+| RQ02 | No deseo que la aplicacion funcione con internet, debe contar con la capacidad de guardar los datos como principal el acceso de los veterinarios a las historias clinicas de cada                 | Cristian Escobar | Andres Herreño |
 
 
 
