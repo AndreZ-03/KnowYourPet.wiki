@@ -5,6 +5,10 @@ Historia clínica de mascota, para un médico que hace anotaciones de la mascota
 
  ## REQUISITOS:
 
+| No | Descripción | 
+|------|---------------------------------------------------------------------------------------------------------------------------| 
+| R01 | Gestionar las  historias clínicas (fecha actual, nombre mascota, nombre propietario, raza, edad, médico, observaciones, Tipo de Animal, teléfono) .
+
 
 
 
