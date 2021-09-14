@@ -21,5 +21,5 @@ Historia clínica de mascota, para un médico que hace anotaciones de la mascota
 
 
 
-CLIENTE: Cristian Daniel Escobar Leal
-INGENIERO: Andres Felipe Herreño Cardenas
+CLIENTE: Cristian Daniel Escobar Leal.
+INGENIERO: Andres Felipe Herreño Cárdenas.
