@@ -13,7 +13,7 @@ Historia clínica de mascota, para un médico que hace anotaciones de la mascota
 | R04 |Persistir los datos en BD o en archivo binario.
 | R05 |Historial de enfermedades de la mascota.
 | R06 |Cualquier médico que pertenezca a la clínica, tendrá la posibilidad de realizar modificaciones sobre las historias clínicas de una mascota.
-| R07 |La clínica, podrá contar con mínimo un médico para atención de las mascotas, que será el encargado de interactuar sobre las historias clínicas, para poder realizar los ajustes, se deberá incorporar un método de seguridad
+| R07 |La clínica, podrá contar con mínimo un médico para atención de las mascotas, que será el encargado de interactuar sobre las historias clínicas, para poder realizar los ajustes, se deberá incorporar un método de validación de identidad.
 
 
 
