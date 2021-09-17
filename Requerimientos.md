@@ -1,18 +1,23 @@
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Crear una interfaz con la que el usuario pueda autenticarse por medio de un Usuario y Contraseña. | Cristian Escobar | Andres Herreño | 
-| RQ02 |Tener la capacidad de crear un nuevo usuario desde la ventana de la interfaz principal para que los nuevos médicos se puedan registrar. | Cristian Escobar | Andres Herreño | 
+
+| RQ01 | Crear una interfaz con la que el medico pueda autenticarse por medio de un Usuario y Contraseña. | Cristian Escobar | Andres Herreño | 
+| RQ02 |Tener la capacidad de crear un nuevo usuario desde la ventana de la interfaz principal para que los nuevos médicos se puedan registrar, se requiere que cada medico cuente con un (Nombre, teléfono, correo, especialización) para la creación.
+| Cristian Escobar | Andres Herreño |
+| RQ03 |Contar con la posibilidad de editar eliminar o modificar los datos de cada medico o usuario registrado.
+| Cristian Escobar | Andres Herreño |
+| RQ04 |Tener la opción de crear nuevas historias clínicas para poder almacenar los datos de cada mascota que sea atendida.(fecha actual, nombre mascota, Tipo de Animal, raza, edad, nombre propietario, teléfono,  médico, observaciones, ) | Cristian Escobar | Andres Herreño |
+| RQ05 |Contar con un repositorio de datos sobre enfermedades mas comunes por tipo de animal para contar con una información base al momento de atender una mascota, a la cual el medico puede acceder si es necesario.| Cristian Escobar | Andres Herreño |
+| RQ06 |Contar con la posibilidad acceder a cada historia clínica que haya sido creada en la aplicación, para poder editar eliminar modificar o simplemente visualizar datos que sean necesarios. 
+| Cristian Escobar | Andres Herreño |
+| RQ07 |
+| Cristian Escobar | Andres Herreño |
 
 
 
 
 
-
-, a la que pueden acceder por medio de un usuario y contraseña que en un primer instante puede ser creado por el mismo usuario y así permitir un acceso privado a la información y posible investigación de cada medico vinculado.                   | Cristian Escobar | Andres Herreño | 
-| RQ02 | No deseo que la aplicación funcione con internet, debe contar con la capacidad de guardar los datos como principal el acceso de los veterinarios a las historias clínicas de cada  una de las mascotas que trato cada cliente.               | Cristian Escobar | Andres Herreño |
-| RQ03 | Una forma de obtener datos donde se pueda evidenciar el tipo y la frecuencia de la enfermedad en ciertas razas de animales para poder obtener un criterio básico sobre el tipo de procedimiento a seguir.    | Cristian Escobar | Andres Herreño |
-| RQ04 | Cualquier medico que acceda al sistema desde la interfaz tendrá la posibilidad de realizar ajustes a las historia clínicas, utilizando su usuario y solo podrá modificar historia clínicas creadas por el mismo usuario.    | Cristian Escobar | Andres Herreño |
 
 
 
