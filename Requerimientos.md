@@ -6,7 +6,7 @@
 | RQ03 |Contar con la posibilidad de editar eliminar o modificar los datos de cada medico o usuario registrado.| Cristian Escobar | Andres Herreño |
 | RQ04 |Tener la opción de crear nuevas historias clínicas para poder almacenar los datos de cada mascota que sea atendida.(fecha actual, nombre mascota, Tipo de Animal, raza, edad, nombre propietario, teléfono,  médico, observaciones, ) | Cristian Escobar | Andres Herreño |
 | RQ05 |Contar con un repositorio de datos sobre enfermedades mas comunes por tipo de animal para contar con una información base al momento de atender una mascota, a la cual el medico puede acceder si es necesario.| Cristian Escobar | Andres Herreño |
-| RQ06 |Contar con la posibilidad acceder a cada historia clínica que haya sido creada en la aplicación, para poder editar eliminar modificar o simplemente visualizar datos que sean necesarios. | Cristian Escobar | Andres Herreño |
+| RQ06 |Contar con la posibilidad  de acceder a  cada historia clínica que haya sido creada en la aplicación, para poder editar eliminar modificar o simplemente visualizar datos que sean necesarios. | Cristian Escobar | Andres Herreño |
 | RQ07 || Cristian Escobar | Andres Herreño |
 
 
