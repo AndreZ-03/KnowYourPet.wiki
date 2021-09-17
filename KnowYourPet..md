@@ -1,7 +1,7 @@
 NOMBRE: KnowYourPet.
 
 ## OBJETO: 
-Historia clínica de mascota, para un médico que hace anotaciones de la mascota que atiende, por que las mascotas no van tan seguido, pero saber que tipo de mascotas es la que más se atienden, enfermedades y diagnósticos más comunes, que cuadros, generar información a raíz de los datos obtenidos, para promover al cliente ciertas ideas.
+Se crea una aplicación (KnowYourPet) a la que se puede acceder por medio de una interfaz de usuario, donde los médicos de una clínica podrán crear historias clínicas de sus pacientes (Mascotas), donde se podrán realizar anotaciones sobre cada procedimiento que se realice, para contar  con un repositorio de información sobre las enfermedades más comunes, las mascotas que tienden a ir más seguido a una revisión veterinaria y algunos diagnósticos que posteriormente serán usados para promover ideas sobre la forma de atender a sus clientes.
 
  ## REQUISITOS:
 
