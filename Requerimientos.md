@@ -1,7 +1,6 @@
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-
 | RQ01 | Crear una interfaz con la que el medico pueda autenticarse por medio de un Usuario y Contraseña. | Cristian Escobar | Andres Herreño | 
 | RQ02 |Tener la capacidad de crear un nuevo usuario desde la ventana de la interfaz principal para que los nuevos médicos se puedan registrar, se requiere que cada medico cuente con un (Nombre, teléfono, correo, especialización) para la creación.
 | Cristian Escobar | Andres Herreño |
