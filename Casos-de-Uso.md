@@ -1,3 +1,22 @@
+| Código| Nombre  | Prioridad |
+|--------|----------|-----------|
+|CU01| Crear Usuario | Alta |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Almacenar un destino de viaje
 ## Identificación
 
