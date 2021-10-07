@@ -20,12 +20,12 @@
 | -----| ---- |
 | Autor | Andres Felipe Herreño Cárdenas - 04/40/2021 |
 | Nombre | Crear Usuario |
-| Descripción | Se debe autenticar un docente con un correo electrónico y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones de docente, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique correo y clave, intente de nuevo"  |
-| Datos entrada| correo del docente, clave |
-| Datos salida| N/A |
-| Actor | docente|
+| Descripción | Se debe crear un usuario si es la primera vez que este ingresa donde se pedirán datos como  (Nombre, teléfono, edad, Dirección, correo, especialización) para ser almacenados y posteriormente validados para así tener privacidad en la información manejada por cada medico |
+| Datos entrada| Crear un Usuario, Crear una Contraseña |
+| Datos salida| Un nuevo usuario y contraseña |
+| Actor | Usuario/Medico|
 | Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
+| Precondiciones  | No tener un usuario creado anteriormente|
 | Postcondiciones | N/A |
 | Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
 
