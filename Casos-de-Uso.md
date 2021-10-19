@@ -9,7 +9,7 @@
 |CU07| Acceder a Repositorio de Información | Media |
 
 
-https://user-images.githubusercontent.com/90292667/137958997-1f6a99bd-3480-473c-89f6-a61a7670a92e.png
+(https://user-images.githubusercontent.com/90292667/137958997-1f6a99bd-3480-473c-89f6-a61a7670a92e.png)
 
 ### Crear Usuario
 ## Identificación
