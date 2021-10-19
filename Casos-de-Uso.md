@@ -60,7 +60,26 @@
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Tener un usuario creado anteriormente|
 | Precondiciones  | Un usuario modificado |
-| Mockup| Se llega dando clic en modificar usuario en la primera interfaz.
+| Mockup| Se llega dando clic en modificar usuario en la primera interfaz. ![Demo (1)](https://user-images.githubusercontent.com/90292667/137986828-2d46218c-c03d-4a2a-87b3-e08e70606452.png)
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Digita los nuevos datos |  |
+| 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar el nombre del usuario para evitar repeticiones|
+| |5. Modifica y almacena los datos|
+| | 6. Persistir la información, y devolver mensaje de usuario creado exitosamente|
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 1. Los datos no se modificaron | 1.1. No modifica  |
+| 3. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de almacenar|
 
 
 
