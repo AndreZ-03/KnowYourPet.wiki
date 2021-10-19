@@ -33,9 +33,9 @@
 | -----| ---- |
 | 1. Digita los datos |  |
 | 2. Hacer clic sobre botón "Crear"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| | 4. Validar el nombre del usuario para evitar repeticiones|
+| | 5. Persistir la información, y devolver mensaje de usuario creado exitosamente|
+
 
 ## Excepciones
 
