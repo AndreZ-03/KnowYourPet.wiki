@@ -9,8 +9,7 @@
 |CU07| Acceder a Repositorio de Información | Media |
 
 
-
-
+https://github.com/AndreZ-03/Requisitos-1/issues/2#issue-1030554629
 
 
 ### Crear Usuario
