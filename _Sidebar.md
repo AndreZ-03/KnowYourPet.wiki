@@ -3,7 +3,7 @@
 #### Análisis
 * [Requisitos](Home)
 * [Requerimientos](Requerimientos)
-* [Casos de Uso] (Casos de Uso)
+* [Casos de Uso] (CasosDeUso)
 
 #### Diseño
 * [Modelo de Concepto](Modelo Conceptual)
