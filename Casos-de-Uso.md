@@ -24,15 +24,15 @@
 | Actor | Usuario/Medico|
 | Requerimiento  base  | RQ02|
 | Precondiciones  | No tener un usuario creado anteriormente|
-| Postcondiciones | N/A |
-| Mockup| Se llega dando clic en crear usuario de la primera interfaz. |
+| Postcondiciones | Mostrara un usuario creado exitosamente |
+| Mockup| Se llega dando clic en crear usuario de la primera interfaz. ![Demo (1)](https://user-images.githubusercontent.com/90292667/137961902-7e37b792-a59a-4702-9de6-0ab752325825.png) |
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| 2. Hacer clic sobre botón "Crear"| 3. Validar que los datos no estén vacíos  |
 | | 4. Validar que las fechas sean mayores a hoy|
 | | 5. Persistir la información, y devolver mensaje de éxito |
 | | 6. Mostrar en pantalla el mensaje de éxito |
