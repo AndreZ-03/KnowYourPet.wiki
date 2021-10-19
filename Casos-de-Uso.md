@@ -11,8 +11,8 @@
 
 ![Demo (1)](https://user-images.githubusercontent.com/90292667/137958997-1f6a99bd-3480-473c-89f6-a61a7670a92e.png)
 
-### Crear Usuario
-## Identificación
+## Crear Usuario
+### Identificación
 
 | Campo| Información|
 | -----| ---- |
@@ -27,7 +27,7 @@
 | Postcondiciones | Mostrara un usuario creado exitosamente |
 | Mockup| Se llega dando clic en crear usuario de la primera interfaz. ![Demo (1)](https://user-images.githubusercontent.com/90292667/137961902-7e37b792-a59a-4702-9de6-0ab752325825.png) |
 
-## Flujo
+### Flujo
 
 | Actor | Sistema|
 | -----| ---- |
@@ -37,7 +37,7 @@
 | | 5. Persistir la información, y devolver mensaje de usuario creado exitosamente|
 
 
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
