@@ -16,7 +16,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Andres Felipe Herreño Cárdenas - 04/40/2021 |
+| Autor | Andres Felipe Herreño Cárdenas - 04/10/2021 |
 | Nombre | Crear Usuario |
 | Descripción | Se debe crear un usuario si es la primera vez que este ingresa donde se pedirán datos como  (Nombre, teléfono, edad, Dirección, correo, especialización) para ser almacenados y posteriormente validados para así tener privacidad en la información manejada por cada medico |
 | Datos entrada| Crear un Usuario, Crear una Contraseña, teléfono, edad, dirección, correo, especialización |
@@ -51,7 +51,7 @@
 ### Identificación
 | Campo| Información|
 | -----| ---- |
-| Autor | Andres Felipe Herreño Cárdenas - 04/40/2021 |
+| Autor | Andres Felipe Herreño Cárdenas - 04/10/2021 |
 | Nombre | Modificar Usuario |
 | Descripción | So podrá modificar un usuario que ya ha sido creado anteriormente, se podrán actualizar todos los datos y se podrá administrar información adicional si así se desea, al momento de la modificación ya se podrán observar los datos que fueron solicitados dentro de la creación del usuario en la primera instancia.|
 | Datos entrada | Se necesitaran los datos o el usuario que quiere ser modificado |
