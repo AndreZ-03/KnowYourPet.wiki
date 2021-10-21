@@ -19,6 +19,6 @@
 
 #### Implementación
 * [URL De Producción](prox)
-* [Acta de Entrega] (prox)
+* [Acta de Entrega](prox)
 * [Presentación Final](prox)
 
