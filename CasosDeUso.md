@@ -16,7 +16,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Andres Felipe Herreño Cárdenas - 04/10/2021 |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
 | Nombre | Crear Usuario |
 | Descripción | Se debe crear un usuario si es la primera vez que este ingresa donde se pedirán datos como  (Nombre, teléfono, edad, Dirección, correo, especialización) para ser almacenados y posteriormente validados para así tener privacidad en la información manejada por cada medico |
 | Datos entrada| Crear un Usuario, Crear una Contraseña, teléfono, edad, dirección, correo, especialización |
@@ -51,15 +51,15 @@
 ### Identificación
 | Campo| Información|
 | -----| ---- |
-| Autor | Andres Felipe Herreño Cárdenas - 04/10/2021 |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
 | Nombre | Modificar Usuario |
-| Descripción | So podrá modificar un usuario que ya ha sido creado anteriormente, se podrán actualizar todos los datos y se podrá administrar información adicional si así se desea, al momento de la modificación ya se podrán observar los datos que fueron solicitados dentro de la creación del usuario en la primera instancia.|
+| Descripción | Se podrá modificar un usuario que ya ha sido creado anteriormente, se podrán actualizar todos los datos y se podrá administrar información adicional si así se desea, al momento de la modificación ya se podrán observar los datos que fueron solicitados dentro de la creación del usuario en la primera instancia.|
 | Datos entrada | Se necesitaran los datos o el usuario que quiere ser modificado |
 | Datos salida| Datos del usuario actualizados |
 | Actor | Usuario |
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Tener un usuario creado anteriormente|
-| Precondiciones  | Un usuario modificado |
+| Postcondiciones  | Un usuario modificado |
 | Mockup| Se llega dando clic en modificar usuario en la primera interfaz. ![Demo (1)](https://user-images.githubusercontent.com/90292667/137986828-2d46218c-c03d-4a2a-87b3-e08e70606452.png)
 
 ### Flujo
@@ -70,7 +70,7 @@
 | 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Validar el nombre del usuario para evitar repeticiones|
 | |5. Modifica y almacena los datos|
-| | 6. Persistir la información, y devolver mensaje de usuario creado exitosamente|
+| | 6. Persistir la información, y devolver mensaje de usuario modificado exitosamente|
 
 ### Excepciones
 
@@ -80,6 +80,37 @@
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
 |  | 3.3. Volver a la pantalla de almacenar|
+
+## Eliminar Usuario
+### Identificación
+| Campo| Información|
+| -----| ---- |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
+| Nombre | Eliminar Usuario |
+| Descripción | Se podrá eliminar un usuario que ya este registrado dentro de la aplicación al eliminarlo todos su datos y registros se perderán por este motivo eliminar un usuario significaría toda la perdida de información, esto puede hacerse en la opción de modificar usuario dentro de la primera interfaz de autenticación de los usuarios, esta acción solo la podrá realizar el administrador|
+| Datos entrada | Se necesitara acceder como administrador y tener un usuario que eliminar |
+| Datos salida| Dato y usuario eliminados |
+| Actor | Administrador |
+| Requerimiento  base  | RQ03|
+| Precondiciones  | Tener un usuario creado anteriormente|
+| Postcondiciones  | Un usuario eliminado |
+| Mockup| Se llega dando clic en modificar usuario en la primera interfaz. ![Demo (1)](https://user-images.githubusercontent.com/90292667/138369411-f92c7b9b-2733-4c47-8e99-365a982f6a3c.png)
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Accede como administrador |  |
+| 2. Hacer clic sobre botón "Eliminar"| 3. Validar el usuario a eliminar  |
+| | 4. eliminara usuario e información|
+| |5. Persistir la información, y devolver mensaje de usuario eliminado exitosamente |
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 1. No exista un usuario a eliminar| 1.1. No Elimina  |
+
 
 
 
