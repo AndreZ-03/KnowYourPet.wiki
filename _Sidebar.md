@@ -6,19 +6,19 @@
 * [Casos de Uso](CasosDeUso)
 
 #### Diseño
-* [Modelo de Concepto]
-* [Diagrama de Clases]
-* [Plan de Pruebas]
-* [Modelo Persistencia]
-* [Mapa de Navegación]
+* [Modelo de Concepto](prox)
+* [Diagrama de Clases](prox)
+* [Plan de Pruebas](prox)
+* [Modelo Persistencia](prox)
+* [Mapa de Navegación](prox)
 
 #### Construcción
-* [URL de entrega]
-* [Resultado de Ejecución de Pruebas]
-* [URL Ajustes Pruebas]
+* [URL de entrega](prox)
+* [Resultado de Ejecución de Pruebas](prox)
+* [URL Ajustes Pruebas](prox)
 
 #### Implementación
-* [URL De Producción]
-* [Acta de Entrega] 
-* [Presentación Final]
+* [URL De Producción](prox)
+* [Acta de Entrega] (prox)
+* [Presentación Final](prox)
 
