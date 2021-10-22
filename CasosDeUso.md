@@ -214,3 +214,35 @@
 | Paso | Solución|
 | -----| ---- |
 | 3. Datos iguales | 3.1. No modifica la historia clínica |
+
+
+## Acceder historia clínica
+### Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
+| Nombre | Acceder historia clínica|
+| Descripción | Se podrá acceder a la información que haya sido almacenado anteriormente en la creación de la historia clínica donde se tomaran datos de las observaciones de cada paciente y podrá usarse para crear un repositorio de información(Notas) |
+| Datos entrada| No se necesita |
+| Datos salida| Acceso a la información de cada paciente|
+| Actor | Medico|
+| Requerimiento  base  | RQ06|
+| Precondiciones  | La historia clínica ya ha sido creada y tenga observaciones correspondientes |
+| Postcondiciones | Se visualizo la historia clínica|
+| Mockup| Se da el acceso al seleccionar modificar  la historia clínica. ![Caso 6](https://user-images.githubusercontent.com/90292667/138404754-aa35ae82-fc80-4df4-b3b0-4220468cbac7.png) |
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Clic en Modificar una historia clínica | 2. Mostrar datos guardados |
+| 3. Acceder a la información que se necesite|  |
+
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. No existe historia clínica| 3.1. No visualiza una historia clínica |
+
