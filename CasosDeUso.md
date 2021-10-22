@@ -164,7 +164,7 @@
 | Requerimiento  base  | RQ04|
 | Precondiciones  | Ser un usuario autenticado |
 | Postcondiciones | Se creo la historia clínica|
-| Mockup| Se da el acceso al seleccionar modificar historia clínica ![Caso6](https://user-images.githubusercontent.com/90292667/138404754-aa35ae82-fc80-4df4-b3b0-4220468cbac7.png)
+| Mockup| Se da el acceso al seleccionar la historia clínica ![Caso6](https://user-images.githubusercontent.com/90292667/138403503-57826da8-791d-4248-8805-39045b82a1ff.png)
 
 ### Flujo
 
@@ -198,7 +198,7 @@
 | Requerimiento  base  | RQ06|
 | Precondiciones  | La historia clínica ya ha sido creada |
 | Postcondiciones | Se modifico la historia clínica|
-| Mockup| Se da el acceso al seleccionar la historia clínica. ![Caso 6](https://user-images.githubusercontent.com/90292667/138404754-aa35ae82-fc80-4df4-b3b0-4220468cbac7.png) |
+| Mockup| Se da el acceso al seleccionar modificar  la historia clínica. ![Caso 6](https://user-images.githubusercontent.com/90292667/138404754-aa35ae82-fc80-4df4-b3b0-4220468cbac7.png) |
 
 ### Flujo
 
