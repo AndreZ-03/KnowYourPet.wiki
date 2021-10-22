@@ -7,7 +7,7 @@
 
 #### Diseño
 * [Modelo de Concepto](ModeloC)
-* [Diagrama de Clases](prox)
+* [Diagrama de Clases](Diagrama Clases)
 * [Plan de Pruebas](prox)
 * [Modelo Persistencia](prox)
 * [Mapa de Navegación](prox)
