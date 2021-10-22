@@ -246,3 +246,34 @@
 | -----| ---- |
 | 3. No existe historia clínica| 3.1. No visualiza una historia clínica |
 
+
+## Acceder a Repositorio de Información 
+### Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
+| Nombre | Acceder a Repositorio de Información |
+| Descripción | Se crea un repositorio de información según estadísticas tomadas por el medico en cada tipo de revisión o análisis de cada historia clínica, al cual se podrá acceder desde la interfaz principal del usuario dando clic en el botón "Notas", también podrá escribir todos los reportes necesarios en la investigación |
+| Datos entrada| Información de análisis medico|
+| Datos salida| Repositorio de información|
+| Actor | Medico|
+| Requerimiento  base  | RQ06|
+| Precondiciones  | La historia clínica ya ha sido creada y tenga observaciones correspondientes |
+| Postcondiciones | Datos de conclusión medica|
+| Mockup| Se da el acceso al seleccionar Notas en la interfaz de usuario. ![Caso 6](https://user-images.githubusercontent.com/90292667/138407333-e658e657-dc0c-4e07-9e09-60b97681cc0d.PNG) |
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Clic en Notas | 2. Mostrar datos guardados |
+| 3. Colocar información nueva de análisis medico| 4. ayudara a calcular estadística sencilla |
+
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. No existe historia clínica| 3.1. no se obtiene informacion |
+
