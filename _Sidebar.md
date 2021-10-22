@@ -6,7 +6,7 @@
 * [Casos de Uso](CasosDeUso)
 
 #### Diseño
-* [Modelo de Concepto](prox)
+* [Modelo de Concepto](Modelo de Concepto)
 * [Diagrama de Clases](prox)
 * [Plan de Pruebas](prox)
 * [Modelo Persistencia](prox)
