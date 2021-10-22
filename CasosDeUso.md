@@ -4,9 +4,10 @@
 |CU02| Modificar Usuario | Media |
 |CU03| Eliminar Usuario | Media |
 |CU04| Autenticar Usuario | Alta|
-|cu05| Crear o Modificar historia clínica | Alta |
-|CU06| Acceder Historia Clínica | Alta |
-|CU07| Acceder a Repositorio de Información | Media |
+|CU05| Crear  historia clínica | Alta |
+|CU06| Modificar historia clínica | Media |
+|CU07| Acceder Historia Clínica | Alta |
+|CU08| Acceder a Repositorio de Información | Media |
 
 
 ![Demo (1)](https://user-images.githubusercontent.com/90292667/137958997-1f6a99bd-3480-473c-89f6-a61a7670a92e.png)
@@ -149,3 +150,67 @@
 |  | 3.3. Solicitara de nuevo los datos|
 
 
+## Crear Historia clínica
+### Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
+| Nombre | Crear historia clínica|
+| Descripción | Solo puede crear una historia clínica un usuario validado, se creara una historia clínica cada vez que se ingrese un nuevo paciente, solicitara datos definidos en el requisito R01 estos serán de importancia para almacenar la información de la mascota, se podrá crear una historia clínica por mascota y aquí se almacenaran los datos y observaciones que el medico veterinario considere. |
+| Datos entrada| Datos de la mascota y observaciones de la consulta |
+| Datos salida| Se creara de manera exitosa la historia clínica |
+| Actor | Medico|
+| Requerimiento  base  | RQ04|
+| Precondiciones  | Ser un usuario autenticado |
+| Postcondiciones | Se creo la historia clínica|
+| Mockup| Se da el acceso al seleccionar modificar historia clínica ![Caso6](https://user-images.githubusercontent.com/90292667/138404754-aa35ae82-fc80-4df4-b3b0-4220468cbac7.png)
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Clic en Modificar una historia clínica |  |
+| 2. Diligenciar los datos necesarios para la creación de la historia clínica| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que no se repita una historia clínica|
+| | 5. Almacenara la información|
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Datos vacíos en la historia clínica | 3.1. No crea la historia clínica |
+|  | 3.2. Mensaje en pantalla "Diligencie todos los campos correctamente"|
+|  | 3.3. Solicitara de nuevo los datos|
+
+
+## Modificar Historia clínica
+### Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
+| Nombre | Modificar historia clínica|
+| Descripción | Se podrán modificar los datos dentro de cada historia clínica que ya se haya creado para dar mas información o corregir un error en los datos, igualmente se accederá directamente a las observaciones de el paciente.|
+| Datos entrada| No se necesita |
+| Datos salida| Se Modificara la historia clínica |
+| Actor | Medico|
+| Requerimiento  base  | RQ06|
+| Precondiciones  | La historia clínica ya ha sido creada |
+| Postcondiciones | Se modifico la historia clínica|
+| Mockup| Se da el acceso al seleccionar la historia clínica. ![Caso 6](https://user-images.githubusercontent.com/90292667/138404754-aa35ae82-fc80-4df4-b3b0-4220468cbac7.png) |
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Clic en Modificar una historia clínica |  |
+| 2. Modificar datos necesarios|  |
+| 3. Clic en guardar| 4. Guardar datos actualizados|
+| | 5. Almacenara la información|
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Datos iguales | 3.1. No modifica la historia clínica |
