@@ -3,7 +3,7 @@
 |CU01| Crear Usuario | Alta |
 |CU02| Modificar Usuario | Media |
 |CU03| Eliminar Usuario | Media |
-|CU04| Autenticar Usuario | Media |
+|CU04| Autenticar Usuario | Alta|
 |cu05| Crear o Modificar historia clínica | Alta |
 |CU06| Acceder Historia Clínica | Alta |
 |CU07| Acceder a Repositorio de Información | Media |
@@ -112,5 +112,40 @@
 | 1. No exista un usuario a eliminar| 1.1. No Elimina  |
 
 
+## Autenticar Usuario
+### Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Andrés Felipe Herreño Cárdenas - 04/10/2021 |
+| Nombre | Autenticar Usuario|
+| Descripción | Para ingresar a la aplicación y los repositorios de información se debe tener un usuario y este debe ser autenticado, esta será la primera interfaz con la que el usuario se encontrara el momento de iniciar la aplicación, la validación se realizara con un usuario creado anteriormente y una contraseña, así se ingresara a la aplicación |
+| Datos entrada| Usuario y Contraseña|
+| Datos salida| Usuario validado exitosamente, acceso a la aplicación |
+| Actor | Usuario/Medico|
+| Requerimiento  base  | RQ01|
+| Precondiciones  | Se debe haber creado un usuario anteriormente|
+| Postcondiciones | Usuario se Valido|
+| Mockup| Esta será la primera interfaz de la aplicación. ![Demo (1)](https://user-images.githubusercontent.com/90292667/138400117-8992a43e-cb1e-478e-a454-6efba51bb1a5.png) |
+
+### Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Digita los datos del usuario |  |
+| 2. Hacer clic sobre botón "Ingresar"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar el usuario si ya esta registrado|
+| | 5. Dara acceso a la aplicación. |
+
+ 
+
+
+### Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. El usuario no esta creado | 3.1. No ingresa a la aplicación  |
+|  | 3.2. Mensaje en pantalla "Usuario no existe"|
+|  | 3.3. Solicitara de nuevo los datos|
 
 
