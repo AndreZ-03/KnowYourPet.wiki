@@ -14,8 +14,8 @@
 
 #### Construcción
 * [URL de entrega](prox)
-* [Resultado de Ejecución de Pruebas](prox)
-* [URL Ajustes Pruebas](prox)
+* [Resultado de Ejecución de Pruebas](Incompleto)
+* [URL Ajustes Pruebas](Incompleto)
 
 #### Implementación
 * [URL De Producción](prox)
