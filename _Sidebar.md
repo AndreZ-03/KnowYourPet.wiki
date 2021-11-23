@@ -9,7 +9,7 @@
 * [Modelo de Concepto](ModeloC)
 * [Diagrama de Clases](DiagramaClases)
 * [Plan de Pruebas](prox)
-* [Modelo Persistencia](prox)
+* [Modelo Persistencia](Persistencia-Modelo)
 * [Mapa de Navegación](prox)
 
 #### Construcción
