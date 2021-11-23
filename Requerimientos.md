@@ -26,5 +26,6 @@
 
 
 
-#### FASE DE ANALISIS
-* [Listado de Requerimientos](Lista_requerimientos)
+#### Requerimientos firmados
+
+[Requerimientos-KnowYourPet.pdf](https://github.com/AndreZ-03/KnowYourPet/files/7591028/Requerimientos-KnowYourPet.pdf)
