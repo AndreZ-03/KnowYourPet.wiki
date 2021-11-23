@@ -10,7 +10,7 @@
 * [Diagrama de Clases](DiagramaClases)
 * [Plan de Pruebas](prox)
 * [Modelo Persistencia](Persistencia-Modelo)
-* [Mapa de Navegación](prox)
+* [Mapa de Navegación](navegacion)
 
 #### Construcción
 * [URL de entrega](prox)
