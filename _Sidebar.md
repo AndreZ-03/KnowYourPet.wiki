@@ -13,7 +13,7 @@
 * [Mapa de Navegación](navegacion)
 
 #### Construcción
-* [URL de entrega](prox)
+* [URL de entrega](URL proyecto)
 * [Resultado de Ejecución de Pruebas](Incompleto)
 * [URL Ajustes Pruebas](Incompleto)
 
