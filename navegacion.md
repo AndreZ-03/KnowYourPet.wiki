@@ -1,5 +1,7 @@
 [Volver](Home)
 
+## Mapa de Navegacion
+![Mapa Navegacion](https://user-images.githubusercontent.com/90292667/143508042-eb4475aa-7d1a-48de-ab85-0da1270fa941.png)
 ## Creación de un usuario
 ![Demo (1)](https://user-images.githubusercontent.com/90292667/137986828-2d46218c-c03d-4a2a-87b3-e08e70606452.png)
 ## Autenticación de un usuario
