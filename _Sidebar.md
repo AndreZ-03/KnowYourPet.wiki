@@ -18,7 +18,7 @@
 * [URL Ajustes Pruebas](Incompleto)
 
 #### Implementación
-* [URL De Producción](prox)
+* [URL De Producción](URLproyecto)
 * [Acta de Entrega](ActaFinal)
 * [Presentación Final](Presentacion)
 
